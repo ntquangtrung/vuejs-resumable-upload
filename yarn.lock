@@ -1111,13 +1111,13 @@
     "@uppy/utils" "^7.1.4"
     exifr "^7.0.0"
 
-"@uppy/tus@^5.1.0":
-  version "5.1.0"
-  resolved "https://registry.yarnpkg.com/@uppy/tus/-/tus-5.1.0.tgz#4052162007d4f3ab3e2ec77deede00d0dae4867c"
-  integrity sha512-B3EetcpqhiRGEA8gvZPbtu2up6sZqmeQLqx10AeG+/O16iB5aqbJR8wzqrEr2DVvS/sTgr2QMu94xT/zG9E8yA==
+"@uppy/tus@^5.1.1":
+  version "5.1.1"
+  resolved "https://registry.yarnpkg.com/@uppy/tus/-/tus-5.1.1.tgz#2bd6673ac1c2a504685a641736f36c9a8208f798"
+  integrity sha512-316kLQfO5H/uUJIMhBYhBrTpeN0Q+d6ykW3pomCvdTkFGCvg20rF3oH/owE3lf2UZZN7ZqBk+wHO0WlQePoklg==
   dependencies:
     "@uppy/companion-client" "^5.1.1"
-    "@uppy/utils" "^7.1.4"
+    "@uppy/utils" "^7.1.5"
     tus-js-client "^4.2.3"
 
 "@uppy/utils@^7.1.1", "@uppy/utils@^7.1.4", "@uppy/utils@^7.1.5":
