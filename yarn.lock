@@ -1047,14 +1047,14 @@
     namespace-emitter "^2.0.1"
     p-retry "^6.1.0"
 
-"@uppy/components@^1.0.3":
-  version "1.1.0"
-  resolved "https://registry.yarnpkg.com/@uppy/components/-/components-1.1.0.tgz#aef0a45e1766ec588586657d608d3516ad4e4ae7"
-  integrity sha512-omiNBzJn49FQznkSwOIGn3TKz+3r4T+y8sxWIBDMO6De2genzywRk1drAWO9GbSAF3htlVuvamNojQ2pSLeh3w==
+"@uppy/components@^1.2.0":
+  version "1.2.0"
+  resolved "https://registry.yarnpkg.com/@uppy/components/-/components-1.2.0.tgz#20d815ca7920f8d875cb40b942a7e2878fc19ea8"
+  integrity sha512-rtIr+77Rw/q5Vw++xazF1dCg2d4A4zT9CV+ZyN8Rsx8xiIr2CxCR4TaHHBy+WeC0b7Mk6yNuJ0wUa34tFJ6pKg==
   dependencies:
     clsx "^2.1.1"
     dequal "^2.0.3"
-    preact "^10.5.13"
+    preact "^10.26.10"
     pretty-bytes "^6.1.1"
 
 "@uppy/core@^5.2.0":
@@ -1128,13 +1128,13 @@
     lodash "^4.17.21"
     preact "^10.5.13"
 
-"@uppy/vue@^3.1.0":
-  version "3.1.0"
-  resolved "https://registry.yarnpkg.com/@uppy/vue/-/vue-3.1.0.tgz#0faf6315b8ff85860720ff5fed6b670d777b524a"
-  integrity sha512-V007Zg/GPS0OJ6F9PkhOhZAMVtSfsq6VO9cq3q1qMdfvknxgoxhcLbEz8I2zJNa2pvF7NeOn46gcGQMyrEvxTQ==
+"@uppy/vue@^3.2.0":
+  version "3.2.0"
+  resolved "https://registry.yarnpkg.com/@uppy/vue/-/vue-3.2.0.tgz#172877f92cba99ffc02586682b9c732f6d13f436"
+  integrity sha512-BZiyUZxpadf3uUp8YzgwRZTIde/m9Ne4ILFygJg7ilFq/Qfb1pBVspG9FJoG23RbOiRuxd4JixwFh0gaFdfL+w==
   dependencies:
-    "@uppy/components" "^1.0.3"
-    preact "^10.5.13"
+    "@uppy/components" "^1.2.0"
+    preact "^10.26.10"
     shallow-equal "^3.0.0"
 
 "@vitejs/plugin-vue@^6.0.3":
@@ -3012,10 +3012,10 @@ postcss@^8.5.0, postcss@^8.5.6:
     picocolors "^1.1.1"
     source-map-js "^1.2.1"
 
-preact@^10.5.13:
-  version "10.28.1"
-  resolved "https://registry.yarnpkg.com/preact/-/preact-10.28.1.tgz#83325f0141bc8c97977c64d532429d667a26b411"
-  integrity sha512-u1/ixq/lVQI0CakKNvLDEcW5zfCjUQfZdK9qqWuIJtsezuyG6pk9TWj75GMuI/EzRSZB/VAE43sNWWZfiy8psw==
+preact@^10.26.10, preact@^10.5.13:
+  version "10.28.3"
+  resolved "https://registry.yarnpkg.com/preact/-/preact-10.28.3.tgz#3c2171526b3e29628ad1a6c56a9e3ca867bbdee8"
+  integrity sha512-tCmoRkPQLpBeWzpmbhryairGnhW9tKV6c6gr/w+RhoRoKEJwsjzipwp//1oCpGPOchvSLaAPlpcJi9MwMmoPyA==
 
 prelude-ls@^1.2.1:
   version "1.2.1"
